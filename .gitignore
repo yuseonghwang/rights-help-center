@@ -1,0 +1,6 @@
+# E2E 실행 결과 (테스트 실행할 때마다 새로 생성)
+tests/e2e_result.json
+
+# Python 캐시
+__pycache__/
+*.pyc
